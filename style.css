@@ -1,0 +1,150 @@
+:root {
+  --primary-color: #2563eb;
+  --bg-color: #f8fafc;
+  --card-bg: #ffffff;
+  --border-color: #cbd5e1;
+  --text-color: #1e293b;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: Tahoma, Arial, sans-serif;
+}
+
+body {
+  background-color: var(--bg-color);
+  color: var(--text-color);
+  padding: 20px;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  background: var(--card-bg);
+  border-radius: 12px;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+  padding: 20px;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 16px;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+h1 {
+  font-size: 1.4rem;
+  color: var(--primary-color);
+}
+
+.hint {
+  font-size: 0.85rem;
+  color: #64748b;
+  margin-bottom: 12px;
+}
+
+button.clear-btn {
+  background-color: #ef4444;
+  color: white;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 0.85rem;
+  transition: background 0.2s;
+}
+
+button.clear-btn:hover {
+  background-color: #dc2626;
+}
+
+/* اسکرول افقی در موبایل */
+.table-wrapper {
+  width: 100%;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+  border: 1px solid var(--border-color);
+  border-radius: 8px;
+}
+
+table {
+  width: 100%;
+  min-width: 900px;
+  border-collapse: collapse;
+  text-align: center;
+}
+
+th,
+td {
+  border: 1px solid var(--border-color);
+  padding: 12px 8px;
+  min-width: 110px;
+}
+
+thead th {
+  background-color: var(--primary-color);
+  color: white;
+  font-size: 0.9rem;
+  position: sticky;
+  top: 0;
+  z-index: 2;
+}
+
+/* ثابت ماندن ستون روزها هنگام اسکرول */
+th:first-child,
+td:first-child {
+  position: sticky;
+  right: 0;
+  background-color: #e2e8f0;
+  color: var(--text-color);
+  font-weight: bold;
+  min-width: 95px;
+  z-index: 1;
+  box-shadow: -2px 0 5px rgba(0, 0, 0, 0.05);
+}
+
+thead th:first-child {
+  background-color: #1d4ed8;
+  color: white;
+  z-index: 3;
+}
+
+td[contenteditable="true"] {
+  background-color: #fff;
+  height: 60px;
+  vertical-align: middle;
+  font-size: 0.9rem;
+  outline: none;
+  transition: background-color 0.2s;
+  cursor: text;
+}
+
+td[contenteditable="true"]:focus {
+  background-color: #eff6ff;
+  box-shadow: inset 0 0 0 2px var(--primary-color);
+}
+
+tbody tr:nth-child(even) td[contenteditable="true"] {
+  background-color: #f8fafc;
+}
+
+tbody tr:nth-child(even) td[contenteditable="true"]:focus {
+  background-color: #eff6ff;
+}
+
+@media (max-width: 600px) {
+  body {
+    padding: 10px;
+  }
+  .container {
+    padding: 12px;
+  }
+  h1 {
+    font-size: 1.2rem;
+  }
+}
