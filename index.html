@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>برنامه هفتگی</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <div class="header">
+        <h1>برنامه هفتگی (۸ تا ۲۴)</h1>
+        <button class="clear-btn" id="clearBtn">پاک کردن همه</button>
+      </div>
+      <p class="hint">
+        💡 روی هر خانه کلیک کنید تا متن بنویسید (خودکار ذخیره می‌شود). در موبایل
+        جدول را به چپ و راست بکشید.
+      </p>
+
+      <div class="table-wrapper">
+        <table id="scheduleTable">
+          <thead>
+            <tr>
+              <th>روز / ساعت</th>
+              <th>۰۸:۰۰ - ۱۰:۰۰</th>
+              <th>۱۰:۰۰ - ۱۲:۰۰</th>
+              <th>۱۲:۰۰ - ۱۴:۰۰</th>
+              <th>۱۴:۰۰ - ۱۶:۰۰</th>
+              <th>۱۶:۰۰ - ۱۸:۰۰</th>
+              <th>۱۸:۰۰ - ۲۰:۰۰</th>
+              <th>۲۰:۰۰ - ۲۲:۰۰</th>
+              <th>۲۲:۰۰ - ۲۴:۰۰</th>
+            </tr>
+          </thead>
+          <tbody id="tableBody"></tbody>
+        </table>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
